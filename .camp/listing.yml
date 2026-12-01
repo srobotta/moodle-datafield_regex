@@ -1,0 +1,26 @@
+# camp listing manifest — descriptive content for your plugin's page.
+# Edit freely and commit; camp ingests this file at each tagged release.
+# Schema: https://camp-registry.org/schema/listing.schema.json
+name: datafield_regex
+summary: Additional field type for regular expression for the database activity
+description: |
+  Provides a new field type to the database activity.
+  The field works the same way as the shorttext field type. However,
+  a regular expression can be used to validate the field input. A custom
+  error message can be provided to the user when his input didn't match the
+  regular expession.
+  The use case of such  a field is when a certain value is requested, such
+  as a registration number etc. that follows a certain format to prevend
+  malformed data.
+labels:
+  # Required disclosure labels — pick all that apply (RFC §4.7):
+  #   fully-free | freemium | paid-service | external-account
+  #   donation-supported | commercial-support-available
+  #   requires-core-patch (needs modifications to Moodle core to work)
+  - fully-free
+# screenshots:
+#   - path: .camp/screenshots/overview.png
+#     caption: Main view
+links:
+#   docs: https://…
+  issues: https://github.com/srobotta/moodle-datafield_regex/issues

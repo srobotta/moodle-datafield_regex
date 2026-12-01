@@ -154,13 +154,18 @@ class data_field_regex extends data_field_base {
         $this->field->name = trim($data->name);
         $this->field->description = trim($data->description);
         $this->field->required = !empty($data->required) ? 1 : 0;
-        $this->field->param1 = !empty($data->param1) ? 1 : 0; // Autolink.
-        $this->field->param2 = !empty($data->param2) ? 1 : 0; // Case-sensitive.
-        if (isset($data->param3)) { // The regular expression term.
+        // Autolink.
+        $this->field->param1 = !empty($data->param1) ? 1 : 0;
+        // Case-sensitive.
+        $this->field->param2 = !empty($data->param2) ? 1 : 0;
+        // The regular expression term.
+        if (isset($data->param3)) {
             $this->field->param3 = trim($data->param3);
         }
-        $this->field->param4 = !empty($data->param4) ? 1 : 0; // Partial match.
-        if (isset($data->param5)) { // Custom error message.
+        // Partial match.
+        $this->field->param4 = !empty($data->param4) ? 1 : 0;
+        // Custom error message.
+        if (isset($data->param5)) {
             $this->field->param5 = trim($data->param5);
         }
 
@@ -294,7 +299,8 @@ class data_field_regex extends data_field_base {
                         if (substr($pattern, $p - 1, 1) !== '\\') {
                             $newpattern .= '\\';
                         }
-                    } else { // Slash was at the beginning of the pattern, and the backslash to escape.
+                    } else {
+                        // Slash was at the beginning of the pattern, and the backslash to escape.
                         $newpattern .= '\\';
                     }
                     // Add the slash that we found before.

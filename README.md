@@ -1,6 +1,7 @@
 # Database Field Regular expression
 
 ![Release](https://img.shields.io/badge/Release-1.8-blue.svg)
+[![MDL Shield](https://img.shields.io/endpoint?url=https%3A%2F%2Fmdlshield.com%2Fapi%2Fbadge%2Fdatafield_regex)](https://mdlshield.com/plugins/datafield_regex)
 [![Moodle Plugin CI](https://github.com/srobotta/moodle-datafield_regex/actions/workflows/moodle-plugin-ci.yml/badge.svg)](https://github.com/srobotta/moodle-datafield_regex/actions/workflows/moodle-plugin-ci.yml)
 [![Moodle Support](https://img.shields.io/badge/Moodle-4.1--5.3-orange)](https://github.com/srobotta/moodle-datafield_regex/actions)
 [![License GPL-3.0](https://img.shields.io/github/license/srobotta/moodle-datafield_regex?color=lightgrey)](https://github.com/srobotta/moodle-datafield_regex/blob/main/LICENSE)
